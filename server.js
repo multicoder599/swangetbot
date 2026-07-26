@@ -28,7 +28,7 @@ const MAIN_CHANNEL_ID = process.env.MAIN_CHANNEL_ID || null;
 
 const CRYPTO_USDT = process.env.CRYPTO_USDT_ADDRESS || 'TRC20_ADDRESS_NOT_SET';
 const CRYPTO_BTC = process.env.CRYPTO_BTC_ADDRESS || 'BTC_ADDRESS_NOT_SET';
-const SUPPORT_USER = process.env.SUPPORT_USERNAME || 'multitech_x';
+const SUPPORT_USER = process.env.SUPPORT_USERNAME || 'digestadmin254';
 
 // ==========================================
 // DATABASE
@@ -1308,7 +1308,7 @@ bot.command("start", async (ctx) => {
     const source = ctx.match || 'organic';
     const user = await getOrCreateUser(ctx);
     await logAction(user.telegramId, 'start', source);
-    const welcomeText = `Hello ${md(ctx.from.first_name) || ''}\n🔥 Welcome to MAPENGTING VIP ACCESS\nChoose your subscription package below 👇`;
+    const welcomeText = `Hello ${md(ctx.from.first_name) || ''}\n🔥 Welcome to GLOBAL DIGEST VIP ACCESS\nChoose your subscription package below 👇`;
     await ctx.replyWithPhoto(IMG_MAIN_BANNER, { caption: welcomeText, reply_markup: mainMenu });
 });
 
@@ -2145,7 +2145,7 @@ bot.callbackQuery("back_home", async (ctx) => {
     userIntent.delete(ctx.from.id);
     pendingIntlPayments.delete(ctx.from.id);
     abandonedCarts.delete(ctx.from.id);
-    const welcomeText = `Hello ${md(ctx.from.first_name) || ''}\n🔥 Welcome to MAPENGTING VIP ACCESS\nChoose your subscription package below 👇`;
+    const welcomeText = `Hello ${md(ctx.from.first_name) || ''}\n🔥 Welcome to GLOBAL DIGEST VIP ACCESS\nChoose your subscription package below 👇`;
 
     try {
         if (ctx.callbackQuery.message?.photo && ctx.callbackQuery.message.photo.length > 0) {
